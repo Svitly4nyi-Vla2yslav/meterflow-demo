@@ -456,6 +456,8 @@ Passwort: MeterFlow2026!
 
 These credentials are intended only for local demonstration data.
 
+The `npm run prisma:seed` command upserts this demo user together with four fixed sample projects and five tasks. Running it again refreshes those seeded records and resets the demo account to the password shown above, but it does not delete additional records created during local testing.
+
 ---
 
 ## Environment variables
